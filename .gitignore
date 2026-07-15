@@ -1,0 +1,27 @@
+# Java/Maven Build Outputs
+**/target/
+**/target/*
+*.class
+*.jar
+*.war
+*.ear
+
+# IDE and Project Settings
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+.vscode/
+bin/
+
+# Logs and temporary files
+*.log
+logfile
+server.log
+temp/
+tmp/
+
+# OS files
+.DS_Store
+Thumbs.db
